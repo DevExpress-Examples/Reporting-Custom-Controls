@@ -4,7 +4,7 @@
     <TargetFrameworks>net10.0;net4.7.2</TargetFrameworks>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Reporting.Core" Version="26.1.5" />
+    <PackageReference Include="DevExpress.Reporting.Core" Version="26.2.3" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\CustomControls.Design\CustomControls.Design.csproj" />

@@ -12,7 +12,7 @@
     <EmbeddedResource Include="Resources\XRPanel.svg" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Reporting.Core" Version="26.1.5" />
+    <PackageReference Include="DevExpress.Reporting.Core" Version="26.2.3" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Properties\" />
