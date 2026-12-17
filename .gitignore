@@ -297,3 +297,20 @@ __pycache__/
 *.xsd.cs
 
 *.bak
+
+# Local npm settings and lock file
+.npmrc
+package-lock.json
+
+# Generated client resources (bundles, icon fonts, jQuery)
+**/wwwroot/**/*.bundle.css
+**/wwwroot/**/dx-reporting-skeleton-screen.css
+**/wwwroot/**/*.bundle.js
+**/wwwroot/**/dxicons.ttf
+**/wwwroot/**/dxicons.woff
+**/wwwroot/**/dxicons.woff2
+**/wwwroot/**/dxiconsmaterial.ttf
+**/wwwroot/**/dxiconsmaterial.woff
+**/wwwroot/**/dxiconsmaterial.woff2
+**/wwwroot/lib/jquery/**/*
+**/wwwroot/lib/jquery/*

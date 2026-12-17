@@ -44,7 +44,7 @@ namespace CustomControls.SwissQRBill {
             };
         }
         static float GetFontHeight(DXFont font) {
-            return TextFormatter.CalculateHeightOfLines(font, 1, DXGraphicsUnit.Document);
+            return TextFormatter.CalculateHeightOfLines(font, DXGraphicsUnit.Document, 1);
         }
         static DXFont CreateFont(string familyName, int fontSize, DXFontStyle fontStyle) {
             return new DXFont(familyName, fontSize, fontStyle);

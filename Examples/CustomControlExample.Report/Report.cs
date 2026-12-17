@@ -40,10 +40,10 @@ namespace CustomControlExample {
 
         public Report() {
             InitializeComponent();
-            //xrSwissQRBill1.CreditorIBAN = "CHXXXXXXXXXXXXXXXXXXA";
+            //xrSwissQRBill1.CreditorIBAN = "CH5800791123000889012";
             //xrSwissQRBill1.Amount = 287.30d;
             //xrSwissQRBill1.Currency = CustomControls.SwissQRBill.Currency.EUR;
-            //xrSwissQRBill1.Reference = "RFXXXXXXXXXXXXXX";
+            //xrSwissQRBill1.Reference = "RF18539007547034";
             //xrSwissQRBill1.AdditionalInformation = "Rechnungsnr. 10978 / Auftragsrnr. 3987";
             //xrSwissQRBill1.CreditorInformation.CountryCode = "CH";
             //xrSwissQRBill1.CreditorInformation.Name = "Schreinerei Habegger & Sohne";
@@ -59,7 +59,7 @@ namespace CustomControlExample {
             //xrSwissQRBill1.DebtorInformation.Street = "Bachliwis";
             //xrSwissQRBill1.DebtorInformation.Town = "Bachenbulach";
 
-            xrSwissQRBill1.StringData = "SPC\r\n0200\r\n1\r\nCHXXXXXXXXXXXXXXXXXXA\r\nS\r\nSchreinerei Habegger & Sohne\r\nUetlibergstrasse\r\n138\r\n8045\r\nZuric\r\nCH\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n287.30\r\nEUR\r\nS\r\nSimon Glarner\r\nBachliwis\r\n55\r\n8184\r\nBachenbulach\r\nCH\r\nSCOR\r\nRFXXXXXXXXXXXXXX\r\nRechnungsnr. 10978 / Auftragsrnr. 3987\r\nEPD\r\n";
+            xrSwissQRBill1.StringData = "SPC\r\n0200\r\n1\r\nCH5800791123000889012\r\nS\r\nSchreinerei Habegger & Sohne\r\nUetlibergstrasse\r\n138\r\n8045\r\nZuric\r\nCH\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n287.30\r\nEUR\r\nS\r\nSimon Glarner\r\nBachliwis\r\n55\r\n8184\r\nBachenbulach\r\nCH\r\nSCOR\r\nRF18539007547034\r\nRechnungsnr. 10978 / Auftragsrnr. 3987\r\nEPD\r\n";
 
         }
 
@@ -370,17 +370,17 @@ namespace CustomControlExample {
             this.xrSwissQRBill1.BorderDashStyle = DevExpress.XtraPrinting.BorderDashStyle.Solid;
             this.xrSwissQRBill1.Borders = DevExpress.XtraPrinting.BorderSide.None;
             this.xrSwissQRBill1.BorderWidth = 1F;
-            this.xrSwissQRBill1.CreditorIBAN = "CHXXXXXXXXXXXXXXXXXXX";
+            this.xrSwissQRBill1.CreditorIBAN = "CH5800791123000889012";
             this.xrSwissQRBill1.Dpi = 254F;
             this.xrSwissQRBill1.Font = new DevExpress.Drawing.DXFont("Times New Roman", 9.75F);
             this.xrSwissQRBill1.ForeColor = System.Drawing.Color.Black;
             this.xrSwissQRBill1.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
             this.xrSwissQRBill1.Name = "xrSwissQRBill1";
             this.xrSwissQRBill1.Padding = new DevExpress.XtraPrinting.PaddingInfo(0, 0, 0, 0, 254F);
-            this.xrSwissQRBill1.Reference = "RFXXXXXXXXXXXXXX";
+            this.xrSwissQRBill1.Reference = "RF18539007547034";
             this.xrSwissQRBill1.SizeF = new System.Drawing.SizeF(2100F, 1100F);
-            this.xrSwissQRBill1.StringData = "SPC\r\n0200\r\n1\r\nCHXXXXXXXXXXXXXXXXXXX\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nCHF\r\n\r\n\r\n\r\n\r\n\r" +
-    "\n\r\n\r\nSCOR\r\nRFXXXXXXXXXXXXXX\r\n\r\nEPD";
+            this.xrSwissQRBill1.StringData = "SPC\r\n0200\r\n1\r\nCH5800791123000889012\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nCHF\r\n\r\n\r\n\r\n\r\n\r" +
+    "\n\r\n\r\nSCOR\r\nRF18539007547034\r\n\r\nEPD";
             this.xrSwissQRBill1.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopLeft;
             // 
             // objectDataSource1
