@@ -75,7 +75,7 @@ namespace CustomControls.SwissQRBill {
         [EditorBrowsable(EditorBrowsableState.Never)]
         [XtraSerializableProperty(XtraSerializationVisibility.Hidden)]
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
-        public override bool CanPublish { get => base.CanPublish; set => base.CanPublish = value; }
+        public override CanPublishOptions CanPublishOptions { get => base.CanPublishOptions; }
 
         //Apperance
         [Browsable(false)]

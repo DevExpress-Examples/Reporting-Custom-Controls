@@ -12,15 +12,19 @@
     var classInfo = controlsFactory.getControlInfo(inheritClass);
 
     class RoundedControlSurface extends classInfo.surfaceType {
-        constructor(control, context) {
-            super(control, context);
-            let borderCss = this.borderCss;
-            this.borderCss = ko.pureComputed(() => {
-                return {
-                    ...borderCss(),
-                    'borderRadius': control.borderCornerRadius()
-                };
-            });
+        // Adds the corner radius to the border styles that the base surface calculates.
+        readBorderCss() {
+            return {
+                ...super.readBorderCss(),
+                'borderRadius': this.controlModel.borderCornerRadius
+            };
+        }
+        // Recalculates the border styles when the corner radius changes.
+        borderCssSources() {
+            return [
+                ...super.borderCssSources(),
+                { model: this.controlModel, properties: ['borderCornerRadius'] }
+            ];
         }
     }
 
